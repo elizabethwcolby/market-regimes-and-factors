@@ -1,0 +1,20 @@
+name: finproj
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - scikit-learn
+  - jupyter
+  - pip
+  - pip:
+      - yfinance
+      - pandas-datareader
+      - hmmlearn
+      - python-dotenv
